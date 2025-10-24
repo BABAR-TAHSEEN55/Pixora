@@ -3,7 +3,7 @@ import logo from "@/../public/logo.webp";
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import FloatingCircles from "@/components/Floating";
+
 import Floating from "@/components/Floating";
 
 const Navbar = () => {
@@ -20,8 +20,10 @@ const Navbar = () => {
     { id: 4, title: "Contact", href: "/contact" },
   ];
   return (
-    <div className="container mx-auto p-4 lg:max-w-348  z-30 m-2">
-      <Floating />
+    // Change this to 348 when needed for max-w-
+    <header className="container mx-auto p-6 lg:max-w-full  m-2 sticky top-0 backdrop-blur z-30 ">
+      {/*<Floating />*/}
+
       <div className="flex justify-between text-white items-center ">
         {/*Logo*/}
         <Image src={logo} alt="logo" className="h-8 w-8" />
@@ -47,7 +49,7 @@ const Navbar = () => {
           </Button>
         </div>
       </div>
-    </div>
+    </header>
   );
 };
 
