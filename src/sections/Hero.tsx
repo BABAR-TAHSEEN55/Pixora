@@ -2,11 +2,14 @@ import { Button } from "@/components/ui/button";
 import cog from "@/assets/cog.png";
 import house from "@/assets/house.jpg";
 import Image from "next/image";
+import { SoftDotNetworkv2 } from "@/components/bg";
 
 const Hero = () => {
   // bg-[radial-gradient(ellipse_200%_100%_at_bottom_left,#fffff,#00000_66%)]
   return (
-    <section className="pt-8 pb-20 m-2">
+    <section className="pt-8 pb-20 m-2 lg:p-6">
+      {/*<SoftDotNetworkv2 />*/}
+
       <div className="container text-white mx-auto">
         <div className="md:flex md:items-center md:gap-8">
           <div className="md:w-1/2 md:flex-1">
